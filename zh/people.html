@@ -22,6 +22,17 @@
   <link rel="stylesheet" href="../assets/lab.css">
   <script src="../assets/lab.js" defer></script>
   
+<style>
+/* One affiliation block at the right of the footer. */
+footer .footcols{display:flex;justify-content:space-between;align-items:flex-start;gap:20px 32px}
+footer .footwhere{margin-left:auto;text-align:right;max-width:100%;line-height:1.72}
+footer .footwhere p{margin:0}
+footer .footwhere .place{display:inline-flex;align-items:center;gap:6px;color:var(--agent)}
+footer .footwhere a:hover{text-decoration:underline}
+footer .footwhere .i{width:1em;height:1em}
+@media(min-width:701px){footer .footcols{flex-direction:row}footer .footwhere{max-width:51%}}
+@media(max-width:700px){footer .footcols{align-items:stretch;gap:18px}footer .footwhere{font-size:13px}}
+</style>
 </head>
 <body data-page="people" id="top">
 <a class="skip" href="#main">跳至正文</a>
@@ -86,8 +97,9 @@
       <div><a href="index.html" class="brand" aria-label="HEAr Lab · 首页"><svg class="logo" viewBox="0 0 100 100" fill-rule="evenodd" aria-hidden="true" focusable="false"><path class="orange" d="M35 18A14 14 0 1 1 7 18A14 14 0 1 1 35 18Z"/><path class="orange" d="M5 95V56C5 46 11.5 39 21 39C34 39 33 53 42 53H50L44 69H39Q31 69 26 66V95Z"/><path class="teal" d="M70 5H88Q95 5 95 12V24Q95 31 88 31H70Q63 31 63 24V12Q63 5 70 5Z M73 14A4 4 0 0 0 73 22H85A4 4 0 0 0 85 14Z"/><path class="teal" d="M95 95H74V66Q69 69 61 69H50L56 53H58Q64 53 64 47Q64 39 72 39H87Q95 39 95 47Z"/></svg><span class="signature">HEA<span class="r">r</span> Lab</span></a>
         <p>人本具身交互实验室</p>
       </div>
-      <div class="footwhere"><p>吴贤铭智能工程学院<br>华南理工大学<br>广州国际校区</p></div>
-      <div class="footmail"><a href="mailto:yuchongz@kth.se"><svg class="i i-mail" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16q2 0 2 2v11q0 2-2 2H4q-2 0-2-2v-11q0-2 2-2ZM3 6l9 7 9-7"/></svg>yuchongz@kth.se</a><a href="contact.html"><svg class="i i-pin" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 10c0 5.6-7.5 12-7.5 12S4.5 15.6 4.5 10a7.5 7.5 0 1 1 15 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>中国 · 广州</a></div>
+      <div class="footwhere"><p>吴贤铭智能工程学院<br>华南理工大学<br>广州国际校区</p>
+        <a class="place" href="contact.html"><svg class="i i-pin" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 10c0 5.6-7.5 12-7.5 12S4.5 15.6 4.5 10a7.5 7.5 0 1 1 15 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>中国 · 广州</a>
+      </div>
     </div>
     
     <div class="copyright"><span>© 2026 HEAr Lab</span><a href="#top">回到顶部<svg class="i i-up" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>

@@ -20,8 +20,40 @@
   <meta property="og:image:alt" content="HEAr Lab">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="stylesheet" href="assets/lab.css">
-  <script src="assets/lab.js" defer></script>
+
   
+<style>
+/* One affiliation block at the right of the footer. */
+footer .footcols{display:flex;justify-content:space-between;align-items:flex-start;gap:20px 32px}
+footer .footwhere{margin-left:auto;text-align:right;max-width:100%;line-height:1.72}
+footer .footwhere p{margin:0}
+footer .footwhere .place{display:inline-flex;align-items:center;gap:6px;color:var(--agent)}
+footer .footwhere a:hover{text-decoration:underline}
+footer .footwhere .i{width:1em;height:1em}
+@media(min-width:701px){footer .footcols{flex-direction:row}footer .footwhere{max-width:51%}}
+@media(max-width:700px){footer .footcols{align-items:stretch;gap:18px}footer .footwhere{font-size:13px}}
+
+.archive .paper{grid-template-columns:minmax(158px,18%) minmax(0,1fr);gap:24px;padding-block:29px}
+.archive .paper h3{line-height:1.43}
+.archive .paper .paper-info{max-width:900px}
+.archive .authors{margin:7px 0 0}
+.archive .paper-actions{gap:6px 20px;margin-top:6px}
+.archive .paper:target,.archive .paper.marked{box-shadow:inset 4px 0 var(--human);padding-inline:20px;background:var(--wash)}
+.archive .paper .award{margin-top:6px}
+.archive{padding-bottom:35px}
+@media(max-width:800px){
+ .archive .paper{grid-template-columns:145px 1fr;gap:17px}
+ .archive .paper .award{white-space:normal;line-height:1.4}
+}
+@media(max-width:700px){
+ .archive .paper{display:block;padding-block:23px}
+ .archive .paper .award{margin-top:0}
+ .archive .paper .venue{gap:6px 20px}
+ .archive .paper:target,.archive .paper.marked{padding-inline:14px}
+ .archive .paper .authors{font-size:14px}
+ .archive{padding-bottom:16px}
+}
+</style>
 </head>
 <body data-page="publications" id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -42,41 +74,80 @@
   </div>
 </header>
 <main id="main">
-<div class="wrap heading"><div><h1>Selected publications</h1></div><div class="counter"><a class="textlink" href="assets/bib/HEAr-selected.bib" download="HEAr-selected.bib">All citations · BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a></div></div>
- <div class="wrap archive">
-  <section class="pubgroup" id="transparency">
-   <h2><a href="research.html#transparency"><span class="num">01</span>Robot state transparency<svg class="i i-arr" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></h2>
-   
-   <article class="paper" id="see-or-hear">
-    <div class="venue"><span title="2023 IEEE International Symposium on Mixed and Augmented Reality">ISMAR 2023</span>
-     </div>
+<div class="wrap heading"><div><h1>Selected publications</h1></div></div>
+<div class="wrap archive">
+  <article class="paper" id="mobility-ai">
+    <div class="venue"><span title="Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems">CHI 2026</span>
+     <span class="award"><svg class="i i-cup" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3v5c0 3.5 2.2 7 5.5 7s5.5-3.5 5.5-7V3zM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-4 0h8"/></svg>Best Paper Award</span></div>
     <div class="paper-info">
-     <h3 lang="en"><a href="https://doi.org/10.1109/ISMAR59233.2023.00128" target="_blank" rel="noopener noreferrer">See or Hear? Exploring the Effect of Visual/Audio Hints and Gaze-assisted Instant Post-task Feedback for Visual Search Tasks in AR</a></h3>
-     <p class="authors" lang="en">Y. Zhang, A. Nowak, Y. Xuan, A. Romanowski, M. Fjeld</p>
-     <p class="summary">In a book search task, 96 participants tested visual and audio hints in augmented reality, with or without feedback based on their gaze.</p>
+     <h3 lang="en"><a href="https://doi.org/10.1145/3772318.3791239" target="_blank" rel="noopener noreferrer">AI That Moves With You: A Review of Interactive Technologies Powered by Large Foundation Models for Mobility Impairment</a></h3>
+     <p class="authors" lang="en">D. Dai, Y. Zhang, Y. Ma, D. Kragic</p>
      <div class="paper-actions">
-       <a class="textlink" href="https://doi.org/10.1109/ISMAR59233.2023.00128" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
-       <a class="textlink" href="assets/bib/see-or-hear.bib" download="see-or-hear.bib" aria-label="Download citation for See or Hear? Exploring the Effect of Visual/Audio Hints and Gaze-assisted Instant Post-task Feedback for Visual Search Tasks in AR">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
-       <template class="citation">@inproceedings{Zhang2023SeeOrHear,
-  title = {{See or Hear? Exploring the Effect of Visual/Audio Hints and Gaze-assisted Instant Post-task Feedback for Visual Search Tasks in AR}},
-  author = {Zhang, Yuchong and Nowak, Adam and Xuan, Yueming and Romanowski, Andrzej and Fjeld, Morten},
-  booktitle = {2023 IEEE International Symposium on Mixed and Augmented Reality},
-  year = {2023},
-  pages = {1113--1122},
-  doi = {10.1109/ISMAR59233.2023.00128},
-  url = {https://doi.org/10.1109/ISMAR59233.2023.00128}
+       <a class="textlink" href="https://doi.org/10.1145/3772318.3791239" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
+       <a class="textlink" href="assets/bib/mobility-ai.bib" download="mobility-ai.bib" aria-label="Download citation for AI That Moves With You: A Review of Interactive Technologies Powered by Large Foundation Models for Mobility Impairment">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
+       <template class="citation">@inproceedings{Dai2026MobilityAi,
+  title = {{AI That Moves With You: A Review of Interactive Technologies Powered by Large Foundation Models for Mobility Impairment}},
+  author = {Dai, Duosi and Zhang, Yuchong and Ma, Yong and Kragic, Danica},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  year = {2026},
+  pages = {1--31},
+  doi = {10.1145/3772318.3791239},
+  url = {https://doi.org/10.1145/3772318.3791239}
 }
 </template>
      </div>
     </div>
    </article>
-   <article class="paper" id="ar-puppeteer">
+  <article class="paper" id="voice-translation">
+    <div class="venue"><span title="Proceedings of the 31st International Conference on Intelligent User Interfaces">IUI 2026</span>
+     <span class="award"><svg class="i i-cup" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3v5c0 3.5 2.2 7 5.5 7s5.5-3.5 5.5-7V3zM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-4 0h8"/></svg>Best Paper Award</span></div>
+    <div class="paper-info">
+     <h3 lang="en"><a href="https://doi.org/10.1145/3742413.3789074" target="_blank" rel="noopener noreferrer">“Same Voice, Different Language”: An Exploration of Voice-Cloned Translation to Support Non-Native Speakers in Online Meetings</a></h3>
+     <p class="authors" lang="en">Y. Ma, Y. Zhang, P. Andrews, Z. Wu, S. Zubicueta Portales, M. Fjeld</p>
+     <div class="paper-actions">
+       <a class="textlink" href="https://doi.org/10.1145/3742413.3789074" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
+       <a class="textlink" href="assets/bib/voice-translation.bib" download="voice-translation.bib" aria-label="Download citation for “Same Voice, Different Language”: An Exploration of Voice-Cloned Translation to Support Non-Native Speakers in Online Meetings">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
+       <template class="citation">@inproceedings{Ma2026VoiceTranslation,
+  title = {{“Same Voice, Different Language”: An Exploration of Voice-Cloned Translation to Support Non-Native Speakers in Online Meetings}},
+  author = {Ma, Yong and Zhang, Yuchong and Andrews, Peter and Wu, Zhikun and Zubicueta Portales, Stephanie and Fjeld, Morten},
+  booktitle = {Proceedings of the 31st International Conference on Intelligent User Interfaces},
+  year = {2026},
+  pages = {1742--1759},
+  doi = {10.1145/3742413.3789074},
+  url = {https://doi.org/10.1145/3742413.3789074}
+}
+</template>
+     </div>
+    </div>
+   </article>
+  <article class="paper" id="emotion-aware">
+    <div class="venue"><span title="International Journal of Human–Computer Interaction">IJHCI 2026</span>
+     </div>
+    <div class="paper-info">
+     <h3 lang="en"><a href="https://doi.org/10.1080/10447318.2026.2675404" target="_blank" rel="noopener noreferrer">Personalizing Emotion-Aware Conversational Agents? Exploring User Traits-Driven Conversational Strategies for Enhanced Interaction</a></h3>
+     <p class="authors" lang="en">Y. Zhang, Y. Ma, D. Fu, S. Zubicueta Portales, M. Fjeld, D. Kragic</p>
+     <div class="paper-actions">
+       <a class="textlink" href="https://doi.org/10.1080/10447318.2026.2675404" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
+       <a class="textlink" href="assets/bib/emotion-aware.bib" download="emotion-aware.bib" aria-label="Download citation for Personalizing Emotion-Aware Conversational Agents? Exploring User Traits-Driven Conversational Strategies for Enhanced Interaction">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
+       <template class="citation">@article{Zhang2026EmotionAware,
+  title = {{Personalizing Emotion-Aware Conversational Agents? Exploring User Traits-Driven Conversational Strategies for Enhanced Interaction}},
+  author = {Zhang, Yuchong and Ma, Yong and Fu, Di and Zubicueta Portales, Stephanie and Fjeld, Morten and Kragic, Danica},
+  journal = {International Journal of Human–Computer Interaction},
+  year = {2026},
+  pages = {1--38},
+  doi = {10.1080/10447318.2026.2675404},
+  url = {https://doi.org/10.1080/10447318.2026.2675404}
+}
+</template>
+     </div>
+    </div>
+   </article>
+  <article class="paper" id="ar-puppeteer">
     <div class="venue"><span title="Social Computing and Social Media, Part I, HCI International 2025">HCII 2025</span>
      </div>
     <div class="paper-info">
      <h3 lang="en"><a href="https://doi.org/10.1007/978-3-031-93539-8_7" target="_blank" rel="noopener noreferrer">LLM-Driven Augmented Reality Puppeteer: Controller-Free Voice-Commanded Robot Teleoperation</a></h3>
      <p class="authors" lang="en">Y. Zhang, B. Orthmann, M. C. Welle, J. van Haastregt, D. Kragic</p>
-     <p class="summary">An augmented reality interface lets people give spoken instructions to a virtual robot to control its physical counterpart.</p>
      <div class="paper-actions">
        <a class="textlink" href="https://doi.org/10.1007/978-3-031-93539-8_7" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
        <a class="textlink" href="assets/bib/ar-puppeteer.bib" download="ar-puppeteer.bib" aria-label="Download citation for LLM-Driven Augmented Reality Puppeteer: Controller-Free Voice-Commanded Robot Teleoperation">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
@@ -93,17 +164,12 @@
      </div>
     </div>
    </article>
-  </section>
-  <section class="pubgroup" id="intent">
-   <h2><a href="research.html#intent"><span class="num">02</span>Multimodal intent alignment<svg class="i i-arr" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></h2>
-   
-   <article class="paper" id="mind-meets-robots">
+  <article class="paper" id="mind-meets-robots">
     <div class="venue"><span title="International Journal of Human–Computer Interaction">IJHCI 2025</span>
      </div>
     <div class="paper-info">
      <h3 lang="en"><a href="https://doi.org/10.1080/10447318.2025.2464915" target="_blank" rel="noopener noreferrer">Mind Meets Robots: A Review of EEG-Based Brain-Robot Interaction Systems</a></h3>
      <p class="authors" lang="en">Y. Zhang, N. Rajabi, F. Taleb, A. Matviienko, Y. Ma, M. Björkman, D. Kragic</p>
-     <p class="summary">This review compares how robots use brain signals to receive deliberate commands or respond to changes in a person’s state.</p>
      <div class="paper-actions">
        <a class="textlink" href="https://doi.org/10.1080/10447318.2025.2464915" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
        <a class="textlink" href="assets/bib/mind-meets-robots.bib" download="mind-meets-robots.bib" aria-label="Download citation for Mind Meets Robots: A Review of EEG-Based Brain-Robot Interaction Systems">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
@@ -122,81 +188,29 @@
      </div>
     </div>
    </article>
-   <article class="paper" id="mobility-ai">
-    <div class="venue"><span title="Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems">CHI 2026</span>
-     <span class="award"><svg class="i i-cup" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3v5c0 3.5 2.2 7 5.5 7s5.5-3.5 5.5-7V3zM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-4 0h8"/></svg>Best Paper Award</span></div>
+  <article class="paper" id="see-or-hear">
+    <div class="venue"><span title="2023 IEEE International Symposium on Mixed and Augmented Reality">ISMAR 2023</span>
+     </div>
     <div class="paper-info">
-     <h3 lang="en"><a href="https://doi.org/10.1145/3772318.3791239" target="_blank" rel="noopener noreferrer">AI That Moves With You: A Review of Interactive Technologies Powered by Large Foundation Models for Mobility Impairment</a></h3>
-     <p class="authors" lang="en">D. Dai, Y. Zhang, Y. Ma, D. Kragic</p>
-     <p class="summary">How can foundation models help people with mobility impairments interact with assistive technologies?</p>
+     <h3 lang="en"><a href="https://doi.org/10.1109/ISMAR59233.2023.00128" target="_blank" rel="noopener noreferrer">See or Hear? Exploring the Effect of Visual/Audio Hints and Gaze-assisted Instant Post-task Feedback for Visual Search Tasks in AR</a></h3>
+     <p class="authors" lang="en">Y. Zhang, A. Nowak, Y. Xuan, A. Romanowski, M. Fjeld</p>
      <div class="paper-actions">
-       <a class="textlink" href="https://doi.org/10.1145/3772318.3791239" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
-       <a class="textlink" href="assets/bib/mobility-ai.bib" download="mobility-ai.bib" aria-label="Download citation for AI That Moves With You: A Review of Interactive Technologies Powered by Large Foundation Models for Mobility Impairment">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
-       <template class="citation">@inproceedings{Dai2026MobilityAi,
-  title = {{AI That Moves With You: A Review of Interactive Technologies Powered by Large Foundation Models for Mobility Impairment}},
-  author = {Dai, Duosi and Zhang, Yuchong and Ma, Yong and Kragic, Danica},
-  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
-  year = {2026},
-  pages = {1--31},
-  doi = {10.1145/3772318.3791239},
-  url = {https://doi.org/10.1145/3772318.3791239}
+       <a class="textlink" href="https://doi.org/10.1109/ISMAR59233.2023.00128" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
+       <a class="textlink" href="assets/bib/see-or-hear.bib" download="see-or-hear.bib" aria-label="Download citation for See or Hear? Exploring the Effect of Visual/Audio Hints and Gaze-assisted Instant Post-task Feedback for Visual Search Tasks in AR">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
+       <template class="citation">@inproceedings{Zhang2023SeeOrHear,
+  title = {{See or Hear? Exploring the Effect of Visual/Audio Hints and Gaze-assisted Instant Post-task Feedback for Visual Search Tasks in AR}},
+  author = {Zhang, Yuchong and Nowak, Adam and Xuan, Yueming and Romanowski, Andrzej and Fjeld, Morten},
+  booktitle = {2023 IEEE International Symposium on Mixed and Augmented Reality},
+  year = {2023},
+  pages = {1113--1122},
+  doi = {10.1109/ISMAR59233.2023.00128},
+  url = {https://doi.org/10.1109/ISMAR59233.2023.00128}
 }
 </template>
      </div>
     </div>
    </article>
-  </section>
-  <section class="pubgroup" id="adaptation">
-   <h2><a href="research.html#adaptation"><span class="num">03</span>Affective adaptation<svg class="i i-arr" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></h2>
-   
-   <article class="paper" id="emotion-aware">
-    <div class="venue"><span title="International Journal of Human–Computer Interaction">IJHCI 2026</span>
-     </div>
-    <div class="paper-info">
-     <h3 lang="en"><a href="https://doi.org/10.1080/10447318.2026.2675404" target="_blank" rel="noopener noreferrer">Personalizing Emotion-Aware Conversational Agents? Exploring User Traits-Driven Conversational Strategies for Enhanced Interaction</a></h3>
-     <p class="authors" lang="en">Y. Zhang, Y. Ma, D. Fu, S. Zubicueta Portales, M. Fjeld, D. Kragic</p>
-     <p class="summary">Two studies examine how personality and cultural background relate to the ways people respond to emotion in a conversational agent’s voice.</p>
-     <div class="paper-actions">
-       <a class="textlink" href="https://doi.org/10.1080/10447318.2026.2675404" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
-       <a class="textlink" href="assets/bib/emotion-aware.bib" download="emotion-aware.bib" aria-label="Download citation for Personalizing Emotion-Aware Conversational Agents? Exploring User Traits-Driven Conversational Strategies for Enhanced Interaction">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
-       <template class="citation">@article{Zhang2026EmotionAware,
-  title = {{Personalizing Emotion-Aware Conversational Agents? Exploring User Traits-Driven Conversational Strategies for Enhanced Interaction}},
-  author = {Zhang, Yuchong and Ma, Yong and Fu, Di and Zubicueta Portales, Stephanie and Fjeld, Morten and Kragic, Danica},
-  journal = {International Journal of Human–Computer Interaction},
-  year = {2026},
-  pages = {1--38},
-  doi = {10.1080/10447318.2026.2675404},
-  url = {https://doi.org/10.1080/10447318.2026.2675404}
-}
-</template>
-     </div>
-    </div>
-   </article>
-   <article class="paper" id="voice-translation">
-    <div class="venue"><span title="Proceedings of the 31st International Conference on Intelligent User Interfaces">IUI 2026</span>
-     <span class="award"><svg class="i i-cup" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3v5c0 3.5 2.2 7 5.5 7s5.5-3.5 5.5-7V3zM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-4 0h8"/></svg>Best Paper Award</span></div>
-    <div class="paper-info">
-     <h3 lang="en"><a href="https://doi.org/10.1145/3742413.3789074" target="_blank" rel="noopener noreferrer">“Same Voice, Different Language”: An Exploration of Voice-Cloned Translation to Support Non-Native Speakers in Online Meetings</a></h3>
-     <p class="authors" lang="en">Y. Ma, Y. Zhang, P. Andrews, Z. Wu, S. Zubicueta Portales, M. Fjeld</p>
-     <p class="summary">What changes for non-native speakers when online meeting translations preserve the speaker’s own voice?</p>
-     <div class="paper-actions">
-       <a class="textlink" href="https://doi.org/10.1145/3742413.3789074" target="_blank" rel="noopener noreferrer">DOI<svg class="i i-ext" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5 18.5 5.5M6.5 5.5h12v12"/></svg></a>
-       <a class="textlink" href="assets/bib/voice-translation.bib" download="voice-translation.bib" aria-label="Download citation for “Same Voice, Different Language”: An Exploration of Voice-Cloned Translation to Support Non-Native Speakers in Online Meetings">BibTeX<svg class="i i-download" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
-       <template class="citation">@inproceedings{Ma2026VoiceTranslation,
-  title = {{“Same Voice, Different Language”: An Exploration of Voice-Cloned Translation to Support Non-Native Speakers in Online Meetings}},
-  author = {Ma, Yong and Zhang, Yuchong and Andrews, Peter and Wu, Zhikun and Zubicueta Portales, Stephanie and Fjeld, Morten},
-  booktitle = {Proceedings of the 31st International Conference on Intelligent User Interfaces},
-  year = {2026},
-  pages = {1742--1759},
-  doi = {10.1145/3742413.3789074},
-  url = {https://doi.org/10.1145/3742413.3789074}
-}
-</template>
-     </div>
-    </div>
-   </article>
-  </section>
- </div>
+</div>
 </main>
 <footer>
   <div class="wrap">
@@ -204,12 +218,58 @@
       <div><a href="index.html" class="brand" aria-label="HEAr Lab · Home"><svg class="logo" viewBox="0 0 100 100" fill-rule="evenodd" aria-hidden="true" focusable="false"><path class="orange" d="M35 18A14 14 0 1 1 7 18A14 14 0 1 1 35 18Z"/><path class="orange" d="M5 95V56C5 46 11.5 39 21 39C34 39 33 53 42 53H50L44 69H39Q31 69 26 66V95Z"/><path class="teal" d="M70 5H88Q95 5 95 12V24Q95 31 88 31H70Q63 31 63 24V12Q63 5 70 5Z M73 14A4 4 0 0 0 73 22H85A4 4 0 0 0 85 14Z"/><path class="teal" d="M95 95H74V66Q69 69 61 69H50L56 53H58Q64 53 64 47Q64 39 72 39H87Q95 39 95 47Z"/></svg><span class="signature">HEA<span class="r">r</span> Lab</span></a>
         <p>Human-centered Embodied Agent Interaction Lab</p>
       </div>
-      <div class="footwhere"><p>Shien-Ming Wu School of Intelligent Engineering<br>South China University of Technology<br>Guangzhou International Campus</p></div>
-      <div class="footmail"><a href="mailto:yuchongz@kth.se"><svg class="i i-mail" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16q2 0 2 2v11q0 2-2 2H4q-2 0-2-2v-11q0-2 2-2ZM3 6l9 7 9-7"/></svg>yuchongz@kth.se</a><a href="contact.html"><svg class="i i-pin" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 10c0 5.6-7.5 12-7.5 12S4.5 15.6 4.5 10a7.5 7.5 0 1 1 15 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Guangzhou, China</a></div>
+      <div class="footwhere"><p>Shien-Ming Wu School of Intelligent Engineering<br>South China University of Technology<br>Guangzhou International Campus</p>
+        <a class="place" href="contact.html"><svg class="i i-pin" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 10c0 5.6-7.5 12-7.5 12S4.5 15.6 4.5 10a7.5 7.5 0 1 1 15 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Guangzhou, China</a>
+      </div>
     </div>
     
     <div class="copyright"><span>© 2026 HEAr Lab</span><a href="#top">Back to top<svg class="i i-up" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>
   </div>
 </footer>
+<script>
+/* HEAr Lab. The two languages use parallel static pages. No framework or server. */
+(() => {
+  'use strict'
+  const $ = s => document.querySelector(s)
+  const all = s => [...document.querySelectorAll(s)]
+  const zh = document.documentElement.lang.startsWith('zh')
+  const t = (en, cn) => zh ? cn : en
+  const page = document.body.dataset.page
+  const state = new URLSearchParams(location.search)
+  const language = $('.lang-option:not([aria-current])')
+  const alternate = language.getAttribute('href')
+  const switchLink = () => {
+    const q = state.toString()
+    language.setAttribute('href', alternate + (q ? '?' + q : '') + location.hash)
+  }
+  const remember = (key, value, defaultValue='') => {
+    if (String(value) !== String(defaultValue)) state.set(key, value)
+    else state.delete(key)
+    switchLink()
+  }
+  const redirectOldLink = () => {
+    if (page === 'index' && /^#(research|people|join|contact|publications)$/.test(location.hash)) {
+      location.replace(location.hash.slice(1) + '.html')
+    }
+  }
+  redirectOldLink()
+  window.addEventListener('hashchange', () => { redirectOldLink(); switchLink() })
+  switchLink()
+  $('.lang-option[aria-current]').addEventListener('click', e => e.preventDefault())
+
+  if (page === 'publications') {
+    const articles = all('.paper')
+    // Local file tabs cannot treat sibling .bib files as same-origin downloads.
+    if (location.protocol === 'file:') {
+      const fileUrl = bib => 'data:application/x-bibtex;charset=utf-8,' + encodeURIComponent(bib)
+      articles.forEach(paper => {
+        const entry = paper.querySelector('.citation').content.textContent
+        paper.querySelector('a[download]').href = fileUrl(entry)
+      })
+    }
+  }
+
+})()
+</script>
 </body>
 </html>
