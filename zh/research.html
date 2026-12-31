@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#f9f8f1">
+  <meta name="theme-color" content="#ffffff">
   <title>研究方向 · HEAr Lab 人本具身交互实验室</title>
   <meta name="description" content="探索人如何通过 XR 理解人形机器人的状态，机器人如何核对人的意图，以及人机协作如何随人的需要持续调整。">
   <link rel="canonical" href="https://hearlab.github.io/zh/research.html">
@@ -33,9 +33,22 @@ footer .footwhere .i{width:1em;height:1em}
 @media(min-width:701px){footer .footcols{flex-direction:row}footer .footwhere{max-width:51%}}
 @media(max-width:700px){footer .footcols{align-items:stretch;gap:18px}footer .footwhere{font-size:13px}}
 
+/* Keep the neutral theme when these pages use the existing hosted stylesheet. */
+:root{--paper:#fff;--paper2:#fff;--wash:#fff;--line:#dce4e7}
+.hero .campus-view{filter:saturate(.38)}
+.hero::before{
+ background:linear-gradient(90deg,rgba(255,255,255,.92),rgba(255,255,255,.77) 31%,rgba(255,255,255,.58) 44%,rgba(255,255,255,.17) 57%,rgba(255,255,255,.32) 86%,rgba(255,255,255,.48)),linear-gradient(to bottom,rgba(255,255,255,.32),transparent 38%,transparent 80%,rgba(255,255,255,.77))
+}
+.controls label span{background:#ffffffd9}
+@media(max-width:840px){
+ .hero::before{background:linear-gradient(to bottom,rgba(255,255,255,.55),rgba(255,255,255,.23) 47%,rgba(255,255,255,.84) 65%,rgba(255,255,255,.98) 88%)}
+}
+@media(max-width:555px){
+ .hero::before{background:linear-gradient(to bottom,rgba(255,255,255,.65),rgba(255,255,255,.25) 42%,rgba(255,255,255,.85) 59%,#fff 86%)}
+}
 /* Interactive research illustrations */
 .exhibit.stage{--edge:clamp(16px,1.8vw,25px);padding:0;overflow:hidden;background:#e4f1ed;border:1px solid #c9ded8;box-shadow:0 3px 10px #132e4003}
-.stage[data-scene=intent]{background:#f5eddd;border-color:#e6dac6}
+.stage[data-scene=intent]{background:#edf4f8;border-color:#d6e2eb}
 .stage .scene-top{display:flex;align-items:center;justify-content:space-between;min-height:51px;padding:11px var(--edge) 1px;gap:8px;color:var(--ink);font-size:15px;font-weight:600;line-height:1.3}
 .stage [data-motion]{width:36px;height:36px;flex:none;display:grid;place-items:center;background:#ffffffe3;color:var(--agent);border:1px solid #17576633;border-radius:50%;padding:0}
 .stage [data-motion]:hover{background:var(--agent);color:white}
@@ -50,7 +63,7 @@ footer .footwhere .i{width:1em;height:1em}
 .stage .variants button{line-height:1.25;font-size:13px;font-weight:600;border-radius:20px;padding:7px 14px;min-height:31px;white-space:nowrap}
 .stage .variants button:hover{background:#d8eae5}
 .stage .variants button[aria-pressed=true]{background:var(--agent);color:white}
-.stage .scene-tools{border-top:1px solid #365e6425;background:#fffef9c4;padding:17px var(--edge) 12px;color:var(--ink)}
+.stage .scene-tools{border-top:1px solid #365e6425;background:#ffffff;padding:17px var(--edge) 12px;color:var(--ink)}
 .stage .outcome{font-size:15px;line-height:1.45;min-height:5.2em}
 .stage .outcome b{display:block;line-height:1.34;font-size:17px;margin-bottom:4px;font-weight:650;letter-spacing:-.012em}
 .stage .outcome span{color:var(--text);text-wrap:pretty}

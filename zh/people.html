@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#f9f8f1">
+  <meta name="theme-color" content="#ffffff">
   <title>团队成员 · HEAr Lab 人本具身交互实验室</title>
   <meta name="description" content="华南理工大学人本具身交互实验室团队成员。">
   <link rel="canonical" href="https://hearlab.github.io/zh/people.html">
@@ -32,6 +32,20 @@ footer .footwhere a:hover{text-decoration:underline}
 footer .footwhere .i{width:1em;height:1em}
 @media(min-width:701px){footer .footcols{flex-direction:row}footer .footwhere{max-width:51%}}
 @media(max-width:700px){footer .footcols{align-items:stretch;gap:18px}footer .footwhere{font-size:13px}}
+
+/* Keep the neutral theme when these pages use the existing hosted stylesheet. */
+:root{--paper:#fff;--paper2:#fff;--wash:#fff;--line:#dce4e7}
+.hero .campus-view{filter:saturate(.38)}
+.hero::before{
+ background:linear-gradient(90deg,rgba(255,255,255,.92),rgba(255,255,255,.77) 31%,rgba(255,255,255,.58) 44%,rgba(255,255,255,.17) 57%,rgba(255,255,255,.32) 86%,rgba(255,255,255,.48)),linear-gradient(to bottom,rgba(255,255,255,.32),transparent 38%,transparent 80%,rgba(255,255,255,.77))
+}
+.controls label span{background:#ffffffd9}
+@media(max-width:840px){
+ .hero::before{background:linear-gradient(to bottom,rgba(255,255,255,.55),rgba(255,255,255,.23) 47%,rgba(255,255,255,.84) 65%,rgba(255,255,255,.98) 88%)}
+}
+@media(max-width:555px){
+ .hero::before{background:linear-gradient(to bottom,rgba(255,255,255,.65),rgba(255,255,255,.25) 42%,rgba(255,255,255,.85) 59%,#fff 86%)}
+}
 </style>
 </head>
 <body data-page="people" id="top">
